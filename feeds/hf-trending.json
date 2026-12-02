@@ -5,424 +5,424 @@
   "feed_url": "https://gaojihao.github.io/github-hot/feeds/hf-trending.json",
   "items": [
     {
+      "id": "https://huggingface.co/Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "title": "Amazon-FMR/Ergo",
+      "summary": "[model] text-generation · ❤ 1110 · ⬇ 3035",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
       "id": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "title": "thinkingmachines/Inkling-2-Mini",
-      "summary": "[model] image-text-to-text · ❤ 6963 · ⬇ 241735",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[model] image-text-to-text · ❤ 7211 · ⬇ 286752",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "title": "baidu/Unlimited-SVG",
+      "summary": "[model] image-text-to-text · ❤ 1101 · ⬇ 5610",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "summary": "[model] text-generation · ❤ 1014 · ⬇ 659285",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "title": "SulphurAI/Sulphur-3",
-      "summary": "[model] · ❤ 1579 · ⬇ 966925",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "title": "unsloth/Inkling-2-Mini-GGUF",
-      "summary": "[model] image-text-to-text · ❤ 1824 · ⬇ 4246128",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[model] text-generation · ❤ 1171 · ⬇ 881090",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "summary": "[model] image-to-image · ❤ 517 · ⬇ 2958",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[model] image-to-image · ❤ 626 · ⬇ 5452",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "summary": "[model] text-generation · ❤ 489 · ⬇ 171591",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "title": "Lightricks/LTX-2.5",
-      "summary": "[model] image-to-video · ❤ 14121 · ⬇ 3074880",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
-      "summary": "[model] text-to-image · ❤ 515 · ⬇ 2688",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "summary": "[model] image-text-to-text · ❤ 1216 · ⬇ 1626620",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "title": "llamaindex/OCRia-nano-1",
-      "summary": "[model] image-to-text · ❤ 506 · ⬇ 14857",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "title": "baidu/ERNIE-5.5-Flash-Preview",
-      "summary": "[model] text-generation · ❤ 510 · ⬇ 5959",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/sand-ai/MAGI-2-preview",
-      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-      "title": "sand-ai/MAGI-2-preview",
-      "summary": "[model] image-text-to-video · ❤ 507",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/inworld/voice-isolator",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "title": "inworld/voice-isolator",
-      "summary": "[model] audio-to-audio · ❤ 1124 · ⬇ 28393",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "title": "inclusionAI/Ming-Image-0.2-Design",
-      "summary": "[model] text-to-image · ❤ 351 · ⬇ 1300",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "title": "Qwen/Qwen3.8-27B",
-      "summary": "[model] image-text-to-text · ❤ 22144 · ⬇ 5121847",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "summary": "[model] text-generation · ❤ 465 · ⬇ 27883",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/higurashi-ai/Haru-4B",
-      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-      "title": "higurashi-ai/Haru-4B",
-      "summary": "[model] audio-to-audio · ❤ 1276 · ⬇ 12732",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "title": "SulphurAI/Sulphur-3",
+      "summary": "[model] · ❤ 1650 · ⬇ 1105896",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
       "title": "ibm-granite/granite-docling-v2-2b",
-      "summary": "[model] image-text-to-text · ❤ 126 · ⬇ 4",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[model] image-text-to-text · ❤ 314 · ⬇ 3088",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-      "title": "strata-engine/Inkling-2-Mini-Strata",
-      "summary": "[model] image-text-to-text · ❤ 416 · ⬇ 5939",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "summary": "[model] feature-extraction · ❤ 281 · ⬇ 3636",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
-      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
-      "title": "XingChen-AGI/Xing4.1-Preview-NVFP4",
-      "summary": "[model] text-generation · ❤ 368 · ⬇ 1592",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "summary": "[model] text-generation · ❤ 553 · ⬇ 230289",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "summary": "[model] image-text-to-text · ❤ 1907 · ⬇ 4862336",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "summary": "[model] · ❤ 224",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "title": "Lightricks/LTX-2.5",
+      "summary": "[model] image-to-video · ❤ 14319 · ⬇ 3059203",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "title": "google/cellgemma-e4b",
+      "summary": "[model] text-generation · ❤ 226 · ⬇ 1544",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "summary": "[model] text-to-image · ❤ 576 · ⬇ 3488",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "title": "sliderforthewin/Looped-Qwen3.8-27B",
+      "summary": "[model] · ❤ 179",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "title": "inclusionAI/Ming-Image-0.2-Design",
+      "summary": "[model] text-to-image · ❤ 412 · ⬇ 1979",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "summary": "[model] image-text-to-text · ❤ 1256 · ⬇ 1903528",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "title": "Qwen/Qwen3.8-27B",
+      "summary": "[model] image-text-to-text · ❤ 22253 · ⬇ 4794947",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "title": "sand-ai/MAGI-2-preview",
+      "summary": "[model] image-text-to-video · ❤ 567",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/higurashi-ai/Haru-4B",
+      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+      "title": "higurashi-ai/Haru-4B",
+      "summary": "[model] audio-to-audio · ❤ 1351 · ⬇ 13978",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/Vyber07/cyber-security",
       "url": "https://huggingface.co/Vyber07/cyber-security",
       "title": "Vyber07/cyber-security",
-      "summary": "[dataset] · ❤ 2494 · ⬇ 127095",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 2602 · ⬇ 131126",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/nvidia/simready-assets",
       "url": "https://huggingface.co/nvidia/simready-assets",
       "title": "nvidia/simready-assets",
-      "summary": "[dataset] · ❤ 1992 · ⬇ 1079813",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 2035 · ⬇ 1027338",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/google/physical-engineerings-last-exam",
       "url": "https://huggingface.co/google/physical-engineerings-last-exam",
       "title": "google/physical-engineerings-last-exam",
-      "summary": "[dataset] · ❤ 476 · ⬇ 635101",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 521 · ⬇ 639222",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/harness-hub/UltraTerminal",
+      "url": "https://huggingface.co/harness-hub/UltraTerminal",
+      "title": "harness-hub/UltraTerminal",
+      "summary": "[dataset] · ❤ 84 · ⬇ 2664",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/Angais/pixel-art-atlas-1.4m",
       "url": "https://huggingface.co/Angais/pixel-art-atlas-1.4m",
       "title": "Angais/pixel-art-atlas-1.4m",
-      "summary": "[dataset] · ❤ 894 · ⬇ 86128",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/ccore/ThreeJS-3D-Scenes-v2",
-      "url": "https://huggingface.co/ccore/ThreeJS-3D-Scenes-v2",
-      "title": "ccore/ThreeJS-3D-Scenes-v2",
-      "summary": "[dataset] · ❤ 251 · ⬇ 5808",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/bones-studio/seed",
-      "url": "https://huggingface.co/bones-studio/seed",
-      "title": "bones-studio/seed",
-      "summary": "[dataset] · ❤ 731 · ⬇ 19614",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/inclusionAI/LingSante-MedGuard",
-      "url": "https://huggingface.co/inclusionAI/LingSante-MedGuard",
-      "title": "inclusionAI/LingSante-MedGuard",
-      "summary": "[dataset] · ❤ 186 · ⬇ 507",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-      "url": "https://huggingface.co/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-      "title": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-      "summary": "[dataset] · ❤ 217 · ⬇ 798",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/harness-hub/UltraTerminals",
-      "url": "https://huggingface.co/harness-hub/UltraTerminals",
-      "title": "harness-hub/UltraTerminals",
-      "summary": "[dataset] · ❤ 36 · ⬇ 519",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/nvidia/USDCraft-10K",
-      "url": "https://huggingface.co/nvidia/USDCraft-10K",
-      "title": "nvidia/USDCraft-10K",
-      "summary": "[dataset] · ❤ 315 · ⬇ 126299",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "url": "https://huggingface.co/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "title": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "summary": "[dataset] · ❤ 780 · ⬇ 4368",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 932 · ⬇ 87100",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/liumindmind/Fable-Kawaii-3D-ThreeJS",
       "url": "https://huggingface.co/liumindmind/Fable-Kawaii-3D-ThreeJS",
       "title": "liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "summary": "[dataset] · ❤ 77 · ⬇ 1674",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 134 · ⬇ 2575",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/yurun-chen/EgoUseBench",
-      "url": "https://huggingface.co/yurun-chen/EgoUseBench",
-      "title": "yurun-chen/EgoUseBench",
-      "summary": "[dataset] · ❤ 129 · ⬇ 137",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/LumineResearch/Lumine2-data",
+      "url": "https://huggingface.co/LumineResearch/Lumine2-data",
+      "title": "LumineResearch/Lumine2-data",
+      "summary": "[dataset] · ❤ 20 · ⬇ 100",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/facedev0/cs2-chat-toxicity-5m",
-      "url": "https://huggingface.co/facedev0/cs2-chat-toxicity-5m",
-      "title": "facedev0/cs2-chat-toxicity-5m",
-      "summary": "[dataset] · ❤ 80 · ⬇ 73",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/bones-studio/seed",
+      "url": "https://huggingface.co/bones-studio/seed",
+      "title": "bones-studio/seed",
+      "summary": "[dataset] · ❤ 772 · ⬇ 19895",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/HuggingFaceFW/fineweb",
-      "url": "https://huggingface.co/HuggingFaceFW/fineweb",
-      "title": "HuggingFaceFW/fineweb",
-      "summary": "[dataset] · ❤ 3973 · ⬇ 405951",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/ccore/ThreeJS-3D-Scenes-v2",
+      "url": "https://huggingface.co/ccore/ThreeJS-3D-Scenes-v2",
+      "title": "ccore/ThreeJS-3D-Scenes-v2",
+      "summary": "[dataset] · ❤ 279 · ⬇ 6495",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/datapointai/multilingual-tts-ad-human-preferences-270k",
-      "url": "https://huggingface.co/datapointai/multilingual-tts-ad-human-preferences-270k",
-      "title": "datapointai/multilingual-tts-ad-human-preferences-270k",
-      "summary": "[dataset] · ❤ 149 · ⬇ 2004",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "url": "https://huggingface.co/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "title": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "summary": "[dataset] · ❤ 242 · ⬇ 913",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/poseljacob/tweet-human-vs-ai-v5",
       "url": "https://huggingface.co/poseljacob/tweet-human-vs-ai-v5",
       "title": "poseljacob/tweet-human-vs-ai-v5",
-      "summary": "[dataset] · ❤ 8",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[dataset] · ❤ 42 · ⬇ 777",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/Digitaluz/uzbek-language-corpus",
-      "url": "https://huggingface.co/Digitaluz/uzbek-language-corpus",
-      "title": "Digitaluz/uzbek-language-corpus",
-      "summary": "[dataset] · ❤ 299 · ⬇ 4595",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "url": "https://huggingface.co/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "title": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "summary": "[dataset] · ❤ 812 · ⬇ 4351",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/ccore/CCORE-Web-Designs",
-      "url": "https://huggingface.co/ccore/CCORE-Web-Designs",
-      "title": "ccore/CCORE-Web-Designs",
-      "summary": "[dataset] · ❤ 143 · ⬇ 1348",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/SeerRay-Lab/TAE-Bench",
+      "url": "https://huggingface.co/SeerRay-Lab/TAE-Bench",
+      "title": "SeerRay-Lab/TAE-Bench",
+      "summary": "[dataset] · ❤ 15 · ⬇ 4",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/ILSVRC/imagenet-1k",
-      "url": "https://huggingface.co/ILSVRC/imagenet-1k",
-      "title": "ILSVRC/imagenet-1k",
-      "summary": "[dataset] · ❤ 1413 · ⬇ 98702",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/gaia-benchmark/GAIA",
+      "url": "https://huggingface.co/gaia-benchmark/GAIA",
+      "title": "gaia-benchmark/GAIA",
+      "summary": "[dataset] · ❤ 1171 · ⬇ 37736",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/JCisHERE/wan2-2-i2v-v3",
-      "url": "https://huggingface.co/JCisHERE/wan2-2-i2v-v3",
-      "title": "JCisHERE/wan2-2-i2v-v3",
-      "summary": "[space] · ❤ 1041",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/Rapidata/llm-to-animation-human-feedback-benchmark",
+      "url": "https://huggingface.co/Rapidata/llm-to-animation-human-feedback-benchmark",
+      "title": "Rapidata/llm-to-animation-human-feedback-benchmark",
+      "summary": "[dataset] · ❤ 10 · ⬇ 20",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/Inception3D/HABI-12K",
+      "url": "https://huggingface.co/Inception3D/HABI-12K",
+      "title": "Inception3D/HABI-12K",
+      "summary": "[dataset] · ❤ 66 · ⬇ 11763",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/HuggingFaceFW/fineweb",
+      "url": "https://huggingface.co/HuggingFaceFW/fineweb",
+      "title": "HuggingFaceFW/fineweb",
+      "summary": "[dataset] · ❤ 4006 · ⬇ 419533",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/ArnieRamesh/CounterStrike-Dataset",
+      "title": "ArnieRamesh/CounterStrike-Dataset",
+      "summary": "[dataset] · ❤ 42 · ⬇ 2432",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/Lego-X/UXInteract",
+      "url": "https://huggingface.co/Lego-X/UXInteract",
+      "title": "Lego-X/UXInteract",
+      "summary": "[dataset] · ❤ 178 · ⬇ 2082",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/yurun-chen/EgoUseBench",
+      "url": "https://huggingface.co/yurun-chen/EgoUseBench",
+      "title": "yurun-chen/EgoUseBench",
+      "summary": "[dataset] · ❤ 161 · ⬇ 161",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "summary": "[space] · ❤ 181",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 215",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/dlouapre/looped-transformers",
       "url": "https://huggingface.co/dlouapre/looped-transformers",
       "title": "dlouapre/looped-transformers",
-      "summary": "[space] · ❤ 104",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 130",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/MiniMaxAI/minimax-h3-image",
       "title": "MiniMaxAI/minimax-h3-image",
-      "summary": "[space] · ❤ 431",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
-      "url": "https://huggingface.co/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
-      "title": "waitinghere/MINIMAX-H3-Ref2VA-Revamped",
-      "summary": "[space] · ❤ 123",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 452",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/hugging-apps/bfs-best-face-swap",
       "title": "hugging-apps/bfs-best-face-swap",
-      "summary": "[space] · ❤ 1170",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/Lakonik/pi-H3",
-      "url": "https://huggingface.co/Lakonik/pi-H3",
-      "title": "Lakonik/pi-H3",
-      "summary": "[space] · ❤ 237",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 1191",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/waitinghere/Krea2T-Revamped",
       "url": "https://huggingface.co/waitinghere/Krea2T-Revamped",
       "title": "waitinghere/Krea2T-Revamped",
-      "summary": "[space] · ❤ 249",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 268",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/HuggingFaceSwarms/PyBot",
-      "url": "https://huggingface.co/HuggingFaceSwarms/PyBot",
-      "title": "HuggingFaceSwarms/PyBot",
-      "summary": "[space] · ❤ 131",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "title": "baidu/Unlimited-SVG",
+      "summary": "[space] · ❤ 69",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/HuggingFaceSwarms/scaling-swarms",
       "url": "https://huggingface.co/HuggingFaceSwarms/scaling-swarms",
       "title": "HuggingFaceSwarms/scaling-swarms",
-      "summary": "[space] · ❤ 61",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 65",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
-      "id": "https://huggingface.co/joelniklaus/harness-leaderboard",
-      "url": "https://huggingface.co/joelniklaus/harness-leaderboard",
-      "title": "joelniklaus/harness-leaderboard",
-      "summary": "[space] · ❤ 592",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "id": "https://huggingface.co/Lakonik/pi-H3",
+      "url": "https://huggingface.co/Lakonik/pi-H3",
+      "title": "Lakonik/pi-H3",
+      "summary": "[space] · ❤ 238",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/HuggingFaceSwarms/PyBot",
+      "url": "https://huggingface.co/HuggingFaceSwarms/PyBot",
+      "title": "HuggingFaceSwarms/PyBot",
+      "summary": "[space] · ❤ 136",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "url": "https://huggingface.co/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "title": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-      "summary": "[space] · ❤ 188",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 200",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/ibm-granite/granite-docling-v2-playground",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-playground",
+      "title": "ibm-granite/granite-docling-v2-playground",
+      "summary": "[space] · ❤ 57",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/harness-hub/harness-leaderboard",
+      "title": "harness-hub/harness-leaderboard",
+      "summary": "[space] · ❤ 601",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/huggingface/moe-blogpost",
+      "url": "https://huggingface.co/huggingface/moe-blogpost",
+      "title": "huggingface/moe-blogpost",
+      "summary": "[space] · ❤ 896",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/rdata92/LTX-2.3-10Eros",
+      "url": "https://huggingface.co/rdata92/LTX-2.3-10Eros",
+      "title": "rdata92/LTX-2.3-10Eros",
+      "summary": "[space] · ❤ 329",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/mrfakename/voice-isolator",
       "url": "https://huggingface.co/mrfakename/voice-isolator",
       "title": "mrfakename/voice-isolator",
       "summary": "[space] · ❤ 82",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/huggingface/moe-blogpost",
-      "url": "https://huggingface.co/huggingface/moe-blogpost",
-      "title": "huggingface/moe-blogpost",
-      "summary": "[space] · ❤ 890",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/ibm-granite/granite-docling-v2-playground",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-playground",
-      "title": "ibm-granite/granite-docling-v2-playground",
-      "summary": "[space] · ❤ 45",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/rdata92/LTX-2.3-10Eros",
-      "url": "https://huggingface.co/rdata92/LTX-2.3-10Eros",
-      "title": "rdata92/LTX-2.3-10Eros",
-      "summary": "[space] · ❤ 313",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/briaai/BRIA-RMBG-3.0",
-      "url": "https://huggingface.co/briaai/BRIA-RMBG-3.0",
-      "title": "briaai/BRIA-RMBG-3.0",
-      "summary": "[space] · ❤ 67",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
       "url": "https://huggingface.co/johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
       "title": "johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing",
-      "summary": "[space] · ❤ 93",
-      "date_published": "2026-12-01T02:57:08.578Z"
-    },
-    {
-      "id": "https://huggingface.co/wank3r/H3EROS",
-      "url": "https://huggingface.co/wank3r/H3EROS",
-      "title": "wank3r/H3EROS",
-      "summary": "[space] · ❤ 78",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 106",
+      "date_published": "2026-12-02T11:07:44.637Z"
     },
     {
       "id": "https://huggingface.co/xyzanonimous5/Qwen-Image-2.1-Studio",
       "url": "https://huggingface.co/xyzanonimous5/Qwen-Image-2.1-Studio",
       "title": "xyzanonimous5/Qwen-Image-2.1-Studio",
-      "summary": "[space] · ❤ 114",
-      "date_published": "2026-12-01T02:57:08.578Z"
+      "summary": "[space] · ❤ 123",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/rdata92/qwen-image-21-uncensored",
+      "url": "https://huggingface.co/rdata92/qwen-image-21-uncensored",
+      "title": "rdata92/qwen-image-21-uncensored",
+      "summary": "[space] · ❤ 130",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/google/cellgemma",
+      "url": "https://huggingface.co/google/cellgemma",
+      "title": "google/cellgemma",
+      "summary": "[space] · ❤ 34",
+      "date_published": "2026-12-02T11:07:44.637Z"
+    },
+    {
+      "id": "https://huggingface.co/briaai/BRIA-RMBG-3.0",
+      "url": "https://huggingface.co/briaai/BRIA-RMBG-3.0",
+      "title": "briaai/BRIA-RMBG-3.0",
+      "summary": "[space] · ❤ 71",
+      "date_published": "2026-12-02T11:07:44.637Z"
     }
   ]
 }
