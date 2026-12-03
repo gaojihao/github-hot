@@ -5,39 +5,67 @@
   "feed_url": "https://gaojihao.github.io/github-hot/feeds/openai-news.json",
   "items": [
     {
+      "id": "https://openai.com/business/customer-stories/intuit",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "2026年12月03日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "summary": "Research · 2026年12月03日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "2026年12月03日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Security · 2026年12月02日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "Company · 2026年12月02日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/godaddy",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "2026年12月02日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Product · 2026年12月02日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/momentic",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Startup · 2026年12月02日",
+      "date_published": "2026-12-03T15:14:25.656Z"
+    },
+    {
       "id": "https://openai.com/index/openai-aws-reinvent-2026",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "summary": "Company · 2026年12月02日",
-      "date_published": "2026-12-02T11:07:44.637Z"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/netomi-2026",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Startup · 2026年11月30日",
-      "date_published": "2026-12-02T11:07:44.637Z"
-    },
-    {
-      "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "summary": "Company · 2026年11月30日",
-      "date_published": "2026-12-02T11:07:44.637Z"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "2026年11月30日",
-      "date_published": "2026-12-02T11:07:44.637Z"
-    },
-    {
-      "id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "Science · 2026年11月24日",
-      "date_published": "2026-12-02T11:07:44.637Z"
+      "date_published": "2026-12-03T15:14:25.656Z"
     }
   ]
 }
