@@ -5,389 +5,452 @@
   "feed_url": "https://gaojihao.github.io/github-hot/feeds/hf-papers.json",
   "items": [
     {
-      "id": "https://huggingface.co/papers/2612.04362",
-      "url": "https://huggingface.co/papers/2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "summary": "2612.04362 · ▲ 131",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.41659",
+      "url": "https://huggingface.co/papers/2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "summary": "2611.41659 · ▲ 152",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03216",
-      "url": "https://huggingface.co/papers/2612.03216",
-      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-      "summary": "2612.03216 · ▲ 84",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.00725",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "summary": "2612.00725 · ▲ 125",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04349",
-      "url": "https://huggingface.co/papers/2612.04349",
-      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-      "summary": "2612.04349 · ▲ 58",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.03907",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "summary": "2612.03907 · ▲ 119",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03900",
-      "url": "https://huggingface.co/papers/2612.03900",
-      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-      "summary": "2612.03900 · ▲ 57",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05086",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "summary": "2612.05086 · ▲ 74",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.01413",
-      "url": "https://huggingface.co/papers/2612.01413",
-      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-      "summary": "2612.01413 · ▲ 54",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06322",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "title": "Agentic Geometric Perception",
+      "summary": "2612.06322 · ▲ 53",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02557",
-      "url": "https://huggingface.co/papers/2612.02557",
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-      "summary": "2612.02557 · ▲ 43",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05163",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "summary": "2612.05163 · ▲ 36",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04359",
-      "url": "https://huggingface.co/papers/2612.04359",
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "summary": "2612.04359 · ▲ 39",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.03411",
+      "url": "https://huggingface.co/papers/2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "summary": "2612.03411 · ▲ 36",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04169",
-      "url": "https://huggingface.co/papers/2612.04169",
-      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-      "summary": "2612.04169 · ▲ 39",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05524",
+      "url": "https://huggingface.co/papers/2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "summary": "2612.05524 · ▲ 35",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02018",
-      "url": "https://huggingface.co/papers/2612.02018",
-      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-      "summary": "2612.02018 · ▲ 32",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04357",
+      "url": "https://huggingface.co/papers/2612.04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "summary": "2612.04357 · ▲ 30",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.36706",
-      "url": "https://huggingface.co/papers/2611.36706",
-      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-      "summary": "2611.36706 · ▲ 29",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05396",
+      "url": "https://huggingface.co/papers/2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "summary": "2612.05396 · ▲ 29",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02632",
-      "url": "https://huggingface.co/papers/2612.02632",
-      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-      "summary": "2612.02632 · ▲ 26",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06137",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "summary": "2612.06137 · ▲ 28",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.01618",
-      "url": "https://huggingface.co/papers/2612.01618",
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "summary": "2612.01618 · ▲ 25",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.03306",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "summary": "2612.03306 · ▲ 26",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04177",
-      "url": "https://huggingface.co/papers/2612.04177",
-      "title": "JeVLM: System 1.5 Made Easy for VLMs",
-      "summary": "2612.04177 · ▲ 19",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05439",
+      "url": "https://huggingface.co/papers/2612.05439",
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "summary": "2612.05439 · ▲ 22",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.00589",
-      "url": "https://huggingface.co/papers/2612.00589",
-      "title": "VERVE: Verified Visual Search",
-      "summary": "2612.00589 · ▲ 17",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05986",
+      "url": "https://huggingface.co/papers/2612.05986",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "summary": "2612.05986 · ▲ 21",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04354",
-      "url": "https://huggingface.co/papers/2612.04354",
-      "title": "Rover: Interaction-Preserving Video Reshooting",
-      "summary": "2612.04354 · ▲ 11",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05675",
+      "url": "https://huggingface.co/papers/2612.05675",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "summary": "2612.05675 · ▲ 20",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.30134",
-      "url": "https://huggingface.co/papers/2611.30134",
-      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
-      "summary": "2611.30134 · ▲ 11",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.02821",
+      "url": "https://huggingface.co/papers/2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "summary": "2612.02821 · ▲ 16",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04209",
-      "url": "https://huggingface.co/papers/2612.04209",
-      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "summary": "2612.04209 · ▲ 10",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04347",
+      "url": "https://huggingface.co/papers/2612.04347",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "summary": "2612.04347 · ▲ 16",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.36547",
-      "url": "https://huggingface.co/papers/2611.36547",
-      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
-      "summary": "2611.36547 · ▲ 8",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05233",
+      "url": "https://huggingface.co/papers/2612.05233",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "summary": "2612.05233 · ▲ 12",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.35460",
-      "url": "https://huggingface.co/papers/2611.35460",
-      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
-      "summary": "2611.35460 · ▲ 8",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04334",
+      "url": "https://huggingface.co/papers/2612.04334",
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "summary": "2612.04334 · ▲ 11",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04228",
-      "url": "https://huggingface.co/papers/2612.04228",
-      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-      "summary": "2612.04228 · ▲ 8",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.41408",
+      "url": "https://huggingface.co/papers/2611.41408",
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "summary": "2611.41408 · ▲ 10",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03230",
-      "url": "https://huggingface.co/papers/2612.03230",
-      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
-      "summary": "2612.03230 · ▲ 7",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.40817",
+      "url": "https://huggingface.co/papers/2611.40817",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "summary": "2611.40817 · ▲ 10",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.40798",
-      "url": "https://huggingface.co/papers/2611.40798",
-      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
-      "summary": "2611.40798 · ▲ 7",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06310",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "summary": "2612.06310 · ▲ 10",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02942",
-      "url": "https://huggingface.co/papers/2612.02942",
-      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
-      "summary": "2612.02942 · ▲ 6",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05501",
+      "url": "https://huggingface.co/papers/2612.05501",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "summary": "2612.05501 · ▲ 9",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.37479",
-      "url": "https://huggingface.co/papers/2611.37479",
-      "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
-      "summary": "2611.37479 · ▲ 5",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05654",
+      "url": "https://huggingface.co/papers/2612.05654",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "summary": "2612.05654 · ▲ 9",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03790",
-      "url": "https://huggingface.co/papers/2612.03790",
-      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
-      "summary": "2612.03790 · ▲ 5",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.02243",
+      "url": "https://huggingface.co/papers/2612.02243",
+      "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+      "summary": "2612.02243 · ▲ 9",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.00098",
-      "url": "https://huggingface.co/papers/2612.00098",
-      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
-      "summary": "2612.00098 · ▲ 5",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.40816",
+      "url": "https://huggingface.co/papers/2611.40816",
+      "title": "ZoomLynx: Learning to Zoom In on What Matters",
+      "summary": "2611.40816 · ▲ 8",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.40797",
-      "url": "https://huggingface.co/papers/2611.40797",
-      "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
-      "summary": "2611.40797 · ▲ 5",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05810",
+      "url": "https://huggingface.co/papers/2612.05810",
+      "title": "Probabilistic Transformers for Generative Models",
+      "summary": "2612.05810 · ▲ 7",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03426",
-      "url": "https://huggingface.co/papers/2612.03426",
-      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
-      "summary": "2612.03426 · ▲ 5",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.38866",
+      "url": "https://huggingface.co/papers/2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "summary": "2611.38866 · ▲ 7",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.39516",
-      "url": "https://huggingface.co/papers/2611.39516",
-      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-      "summary": "2611.39516 · ▲ 4",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05210",
+      "url": "https://huggingface.co/papers/2612.05210",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "summary": "2612.05210 · ▲ 7",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03471",
-      "url": "https://huggingface.co/papers/2612.03471",
-      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
-      "summary": "2612.03471 · ▲ 4",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.34778",
+      "url": "https://huggingface.co/papers/2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "summary": "2611.34778 · ▲ 7",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.00215",
-      "url": "https://huggingface.co/papers/2612.00215",
-      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
-      "summary": "2612.00215 · ▲ 4",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04657",
+      "url": "https://huggingface.co/papers/2612.04657",
+      "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+      "summary": "2612.04657 · ▲ 6",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.00140",
-      "url": "https://huggingface.co/papers/2612.00140",
-      "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
-      "summary": "2612.00140 · ▲ 3",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.02332",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "summary": "2612.02332 · ▲ 5",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.01173",
-      "url": "https://huggingface.co/papers/2612.01173",
-      "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
-      "summary": "2612.01173 · ▲ 3",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.41695",
+      "url": "https://huggingface.co/papers/2611.41695",
+      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+      "summary": "2611.41695 · ▲ 5",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.35928",
-      "url": "https://huggingface.co/papers/2611.35928",
-      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
-      "summary": "2611.35928 · ▲ 3",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06090",
+      "url": "https://huggingface.co/papers/2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "summary": "2612.06090 · ▲ 4",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.31891",
-      "url": "https://huggingface.co/papers/2611.31891",
-      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
-      "summary": "2611.31891 · ▲ 3",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.32562",
+      "url": "https://huggingface.co/papers/2611.32562",
+      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+      "summary": "2611.32562 · ▲ 4",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04360",
-      "url": "https://huggingface.co/papers/2612.04360",
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "summary": "2612.04360 · ▲ 3",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06318",
+      "url": "https://huggingface.co/papers/2612.06318",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "2612.06318 · ▲ 3",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.32828",
-      "url": "https://huggingface.co/papers/2611.32828",
-      "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
-      "summary": "2611.32828 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06312",
+      "url": "https://huggingface.co/papers/2612.06312",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "2612.06312 · ▲ 3",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02421",
-      "url": "https://huggingface.co/papers/2612.02421",
-      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "summary": "2612.02421 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04946",
+      "url": "https://huggingface.co/papers/2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "summary": "2612.04946 · ▲ 3",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03065",
-      "url": "https://huggingface.co/papers/2612.03065",
-      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-      "summary": "2612.03065 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04415",
+      "url": "https://huggingface.co/papers/2612.04415",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "summary": "2612.04415 · ▲ 3",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04257",
-      "url": "https://huggingface.co/papers/2612.04257",
-      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
-      "summary": "2612.04257 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.01893",
+      "url": "https://huggingface.co/papers/2612.01893",
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "summary": "2612.01893 · ▲ 3",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.41860",
-      "url": "https://huggingface.co/papers/2611.41860",
-      "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
-      "summary": "2611.41860 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06254",
+      "url": "https://huggingface.co/papers/2612.06254",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "summary": "2612.06254 · ▲ 2",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03165",
-      "url": "https://huggingface.co/papers/2612.03165",
-      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
-      "summary": "2612.03165 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.25460",
+      "url": "https://huggingface.co/papers/2611.25460",
+      "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
+      "summary": "2611.25460 · ▲ 2",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02425",
-      "url": "https://huggingface.co/papers/2612.02425",
-      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-      "summary": "2612.02425 · ▲ 2",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06302",
+      "url": "https://huggingface.co/papers/2612.06302",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary": "2612.06302 · ▲ 2",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.01612",
-      "url": "https://huggingface.co/papers/2612.01612",
-      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-      "summary": "2612.01612 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06314",
+      "url": "https://huggingface.co/papers/2612.06314",
+      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+      "summary": "2612.06314 · ▲ 2",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02878",
-      "url": "https://huggingface.co/papers/2612.02878",
-      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
-      "summary": "2612.02878 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05164",
+      "url": "https://huggingface.co/papers/2612.05164",
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "summary": "2612.05164 · ▲ 2",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02623",
-      "url": "https://huggingface.co/papers/2612.02623",
-      "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
-      "summary": "2612.02623 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2611.40308",
+      "url": "https://huggingface.co/papers/2611.40308",
+      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+      "summary": "2611.40308 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03522",
-      "url": "https://huggingface.co/papers/2612.03522",
-      "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
-      "summary": "2612.03522 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.03276",
+      "url": "https://huggingface.co/papers/2612.03276",
+      "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "summary": "2612.03276 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03722",
-      "url": "https://huggingface.co/papers/2612.03722",
-      "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
-      "summary": "2612.03722 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.02329",
+      "url": "https://huggingface.co/papers/2612.02329",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "summary": "2612.02329 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.39279",
-      "url": "https://huggingface.co/papers/2611.39279",
-      "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
-      "summary": "2611.39279 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06298",
+      "url": "https://huggingface.co/papers/2612.06298",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "summary": "2612.06298 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.03464",
-      "url": "https://huggingface.co/papers/2612.03464",
-      "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
-      "summary": "2612.03464 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.06293",
+      "url": "https://huggingface.co/papers/2612.06293",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "summary": "2612.06293 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02530",
-      "url": "https://huggingface.co/papers/2612.02530",
-      "title": "Pattern Recognition of Battery Material Dynamics in Global Trade Data",
-      "summary": "2612.02530 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.03383",
+      "url": "https://huggingface.co/papers/2612.03383",
+      "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+      "summary": "2612.03383 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.29665",
-      "url": "https://huggingface.co/papers/2611.29665",
-      "title": "PROPS: Can Visual Generators Keep the Current Look of a Prop?",
-      "summary": "2611.29665 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05410",
+      "url": "https://huggingface.co/papers/2612.05410",
+      "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+      "summary": "2612.05410 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2611.41228",
-      "url": "https://huggingface.co/papers/2611.41228",
-      "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
-      "summary": "2611.41228 · ▲ 1",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05048",
+      "url": "https://huggingface.co/papers/2612.05048",
+      "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+      "summary": "2612.05048 · ▲ 1",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.02459",
-      "url": "https://huggingface.co/papers/2612.02459",
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "summary": "2612.02459 · ▲ 0",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.05100",
+      "url": "https://huggingface.co/papers/2612.05100",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "summary": "2612.05100 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
     },
     {
-      "id": "https://huggingface.co/papers/2612.04204",
-      "url": "https://huggingface.co/papers/2612.04204",
-      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
-      "summary": "2612.04204 · ▲ 0",
-      "date_published": "2026-12-03T15:14:25.656Z"
+      "id": "https://huggingface.co/papers/2612.04759",
+      "url": "https://huggingface.co/papers/2612.04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "summary": "2612.04759 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.04567",
+      "url": "https://huggingface.co/papers/2612.04567",
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "summary": "2612.04567 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.06003",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "summary": "2612.06003 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.04520",
+      "url": "https://huggingface.co/papers/2612.04520",
+      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+      "summary": "2612.04520 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.05462",
+      "url": "https://huggingface.co/papers/2612.05462",
+      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+      "summary": "2612.05462 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.05855",
+      "url": "https://huggingface.co/papers/2612.05855",
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "summary": "2612.05855 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.02323",
+      "url": "https://huggingface.co/papers/2612.02323",
+      "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+      "summary": "2612.02323 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2611.28177",
+      "url": "https://huggingface.co/papers/2611.28177",
+      "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+      "summary": "2611.28177 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.03578",
+      "url": "https://huggingface.co/papers/2612.03578",
+      "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+      "summary": "2612.03578 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
+    },
+    {
+      "id": "https://huggingface.co/papers/2612.04814",
+      "url": "https://huggingface.co/papers/2612.04814",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "summary": "2612.04814 · ▲ 0",
+      "date_published": "2026-12-04T13:28:39.187Z"
     }
   ]
 }
