@@ -5,39 +5,39 @@
   "feed_url": "https://gaojihao.github.io/github-hot/feeds/anthropic-news.json",
   "items": [
     {
-      "id": "https://www.anthropic.com/news/s1-sec",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "summary": "",
-      "date_published": "2026-12-06T08:00:31.625Z"
-    },
-    {
       "id": "https://www.anthropic.com/news/joint-statement-cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "summary": "",
-      "date_published": "2026-12-06T08:00:31.625Z"
+      "date_published": "2026-12-06T20:50:32.995Z"
     },
     {
       "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "title": "Joint statement on transition to post-quantum cryptography",
       "summary": "",
-      "date_published": "2026-12-06T08:00:31.625Z"
+      "date_published": "2026-12-06T20:50:32.995Z"
     },
     {
       "id": "https://www.anthropic.com/news/ipo-close",
       "url": "https://www.anthropic.com/news/ipo-close",
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
       "summary": "",
-      "date_published": "2026-12-06T08:00:31.625Z"
+      "date_published": "2026-12-06T20:50:32.995Z"
     },
     {
       "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "title": "Anthropic prices initial public offering",
       "summary": "",
-      "date_published": "2026-12-06T08:00:31.625Z"
+      "date_published": "2026-12-06T20:50:32.995Z"
+    },
+    {
+      "id": "https://www.anthropic.com/news/roadshow-launch",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "summary": "",
+      "date_published": "2026-12-06T20:50:32.995Z"
     }
   ]
 }
